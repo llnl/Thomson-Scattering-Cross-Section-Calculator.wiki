@@ -12,7 +12,6 @@ Where E<sub>e</sub> is the average flux density of the probe beam (power per uni
 
 ![]( https://chart.googleapis.com/chart?cht=tx&chl=%5Comega%20%3D%20%5Comega_%7Bout%7D-%5Comega_%7Bin%7D)
 
-![](%5Comega_%7Bin%7D%3D%5Cfrac%7B2%5Cpi%20c%7D%7B%5Clambda_%7Bin%7D%7D%3B%20%5Comega_%7Bout%7D%3D%5Cfrac%7B2%5Cpi%20c%7D%7B%5Clambda_%7Bout%7D%7D)
 In these and the following equations, subscript e is used to label the parameters of the electron population, j the two ion populations and subscript s is used to indicate that the equation may be used for either type of population. Parameters n<sub>j</sub> and Z<sub>j</sub> are the density and charge state of each ion species making up the plasmas, and f<sub>e0</sub>, f<sub>j0</sub> are the velocity distributions of each plasma species. For arbitrary distribution functions the electric susceptibilities χ<sub>s</sub> and the total permittivity ϵ are calculated:
 
 ![](https://chart.googleapis.com/chart?cht=tx&chl=%5Cchi_s(%5Comega%2C%5Cvec%7Bk%7D)%20%3D%20%5Cfrac%7B%5Comega_%7Bps%7D%7D%7B%7C%5Cvec%7Bk%7D%7C%5E2%7D%5Cint%5E%5Cinfty_%7B-%5Cinfty%7D%5Cfrac%7B1%7D%7B%5Comega%2F%7C%5Cvec%7Bk%7D%7C-v%7D%5Cfrac%7Bdf_%7Bso%7D(v)%7D%7Bdv%7Ddv)
