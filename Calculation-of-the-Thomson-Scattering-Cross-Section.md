@@ -13,20 +13,24 @@ Where E<sub>e</sub> is the average flux density of the probe beam (power per uni
 ![]( https://chart.googleapis.com/chart?cht=tx&chl=%5Comega%20%3D%20%5Comega_%7Bout%7D-%5Comega_%7Bin%7D)
 
 ![](%5Comega_%7Bin%7D%3D%5Cfrac%7B2%5Cpi%20c%7D%7B%5Clambda_%7Bin%7D%7D%3B%20%5Comega_%7Bout%7D%3D%5Cfrac%7B2%5Cpi%20c%7D%7B%5Clambda_%7Bout%7D%7D)
-The scattering geometry used in these calculations matches that used in the experiment, as illustrated in FIG. 1 a). In these and the following equations, subscript e is used to label the parameters of the electron population, j the two ion populations and subscript s is used to indicate that the equation may be used for either type of population. Parameters n<sub>j</sub> and Z<sub>j</sub> are the density and charge state of each ion species making up the plasmas, and f<sub>e0</sub>, f<sub>j0</sub> are the velocity distributions of each plasma species. For arbitrary distribution functions the electric susceptibilities χ<sub>s</sub> and the total permittivity ϵ are calculated:
+In these and the following equations, subscript e is used to label the parameters of the electron population, j the two ion populations and subscript s is used to indicate that the equation may be used for either type of population. Parameters n<sub>j</sub> and Z<sub>j</sub> are the density and charge state of each ion species making up the plasmas, and f<sub>e0</sub>, f<sub>j0</sub> are the velocity distributions of each plasma species. For arbitrary distribution functions the electric susceptibilities χ<sub>s</sub> and the total permittivity ϵ are calculated:
 
-	χ_s (ω,k ⃗ )=(ω_ps^2)/|k ⃗ |^2  ∫_(-∞)^∞▒〖1/(ω⁄|k ⃗ | -v )  (df_s0 (v))/dv dv  〗
-ε=1+∑_s▒χ_s 	(7)
+![](https://chart.googleapis.com/chart?cht=tx&chl=%5Cchi_s(%5Comega%2C%5Cvec%7Bk%7D)%20%3D%20%5Cfrac%7B%5Comega_%7Bps%7D%7D%7B%7C%5Cvec%7Bk%7D%7C%5E2%7D%5Cint%5E%5Cinfty_%7B-%5Cinfty%7D%5Cfrac%7B1%7D%7B%5Comega%2F%7C%5Cvec%7Bk%7D%7C-v%7D%5Cfrac%7Bdf_%7Bso%7D(v)%7D%7Bdv%7Ddv)
 
-Where ω_psis the species-specific plasma frequency.
-	ω_ps=√((n_s e^2 Z ̅_s)/(ϵ_0 m_S ))	(8)
+![](https://chart.googleapis.com/chart?cht=tx&chl=%5Cepsilon%3D1%2B%5Csum_s%20%5Cchi_s)
 
-For the scope of this paper, we make the simplifying assumption that the distribution functions are Maxwellian.
-	f_s0=√(1/(πv ⃗_(T_S)^2 ))  exp⁡(-|v ⃗_ϕs |^2/(v_Ts^2 ))	(9)
+Where ω<sub>ps</sub> is the species-specific plasma frequency.
 
-	v ⃗_Ts=√((2k_B T_s)/m_s )  ;    v ⃗_ϕs=(ω-k ⃗⋅v ⃗_s)/(|k ⃗|)	(10)
+![]( https://chart.googleapis.com/chart?cht=tx&chl=%5Comega_%7Bps%7D%3D%5Csqrt%7B%5Cfrac%7Bn_se%5E2Z_s%7D%7B%5Cepsilon_0m_s%7D%7D)
 
-Here v ⃗_Ts is the thermal velocity and v ⃗_ϕs is the species-specific Doppler-corrected phase velocity, which accounts for the bulk flow velocity v ⃗_s of the species with respect to the reference frame in which the scattering is measured. The mean drift velocity of the electron population v ⃗_e is calculated based on the weighted mean v ⃗_j and the plasma current density J ⃗:
+Making the simplifying assumption that the distribution functions are Maxwellian.
+
+![]( https://chart.googleapis.com/chart?cht=tx&chl=f_%7Bs0%7D%3D%5Csqrt%7B%5Cfrac%7B1%7D%7B%5Cpi%20%5Cvec%7Bv%7D_%7BTs%7D%5E2%7D%7Dexp(-%5Cfrac%7B%7C%5Cvec%7Bv%7D_%7B%5Cphi%20s%7D%7C%5E2%7D%7Bv_%7BTs%7D%5E2%7D))
+
+![](https://chart.googleapis.com/chart?cht=tx&chl=%7Bv%7D_%7BTs%7D%3D%5Csqrt%7B%5Cfrac%7B2k_BT_s%7D%7Bm_s%7D%7D%3B%5Cvec%7Bv%7D_%7B%5Cphi%20s%7D%20%3D%20%5Cfrac%7B%5Comega-%5Cvec%7Bk%7D%5Ccdot%5Cvec%7Bv%7D_s%7D%7B%7C%5Cvec%7Bk%7D%7C%7D)
+
+Here v<sub>Ts</sub> is the thermal velocity and v<sub>ϕs</sub> is the species-specific Doppler-corrected phase velocity, which accounts for the bulk flow velocity v<sub>s</sub> of the species with respect to the reference frame in which the scattering is measured. The mean drift velocity of the electron population v<sub>e</sub> is calculated based on the weighted mean v<sub>j</sub> and the plasma current density J:
+
 	v ⃗_e=1/n_e  ∑_j▒〖n_j Z ̅_j 〗 v_j-J/(en_e )	(11)
 
 For Maxwellian distributions the susceptibilities can be reduced to the following expression:
