@@ -44,7 +44,7 @@ Where Z' is the derivative of the plasma dispersion function, α<sub>S</sub> is 
 
 The plasma dispersion function can be calculated using the Faddeeva function:
 
-![](https://chart.googleapis.com/chart?cht=tx&chl=w(%5Czeta)%20%3De%5E%7B-%5Czeta%5E2%7D%5Cleft(1%2B%5Cfrac%7B2i%7D%7B%5Csqrt%7B%5Cpi%7D%7D%5Cint%5E%5Czeta_0exp(t%5E2)dt%5Cright)%3B%20%5Cquad%20Z(%5Czeta)%20%3D%20i%5Csqrt%7B%5Cpi%7Dw(%5Czeta)%3B%20%5Cquad%20Z'%3D-2(%5Czeta%20Z(%5Czeta)%2B1)%3B%20)
+![](https://chart.googleapis.com/chart?cht=tx&chl=w(%5Czeta)%20%3De%5E%7B-%5Czeta%5E2%7D%5Cleft(1%2B%5Cfrac%7B2i%7D%7B%5Csqrt%7B%5Cpi%7D%7D%5Cint%5E%5Czeta_0exp(t%5E2)dt%5Cright)%3B%20%5Cquad%20Z(%5Czeta)%20%3D%20i%5Csqrt%7B%5Cpi%7Dw(%5Czeta)%3B%20%5Cquad%20Z'%3D-2(%5Czeta%20Z(%5Czeta)%2B1))
 
 References:
 J. Sheffield, D. Froula, S.H. Glenzer, N.C. Luhmann, and Jr., Plasma Scattering of Electromagnetic Radiation: Theory and Measurement Techniques, 2nd ed. (Academic Press, 2010).
