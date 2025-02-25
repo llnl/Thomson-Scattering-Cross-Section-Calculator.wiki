@@ -4,7 +4,7 @@ The spectral flux Φ<sub>(e,λ)</sub> (W nm<sup>-1</sup>) that should be collect
 
 Where E<sub>e</sub> is the average flux density of the probe beam (power per unit area), λ<sub>in</sub> is the probe wavelength, λ<sub>out</sub> is the scattered wavelength, Ω<sub>C</sub> is the solid angle collected by the diagnostic, V<sub>S</sub>  is the scattering volume and r<sub>e</sub>  is the classical electron radius. S(k,ω) is the dynamic structure factor, describing the spectral density of thermally excited electron density fluctuations of wavevector k and frequency ω.
 
-![](https://latex.codecogs.com/svg.image?S(%5Cvec%7Bk%7D%2C%5Comega)%3D%5Cfrac%7B2%5Cpi%7D%7B%7C%5Cvec%7Bk%7D%7C%7D%5Cleft%7C1-%5Cfrac%7B%5Cchi_e%7D%7B%5Cepsilon%7D%5Cright%7C%5E2f_%7Beo%7D%2B%5Cfrac%7B2%5Cpi%7D%7B%7C%5Cvec%7Bk%7D%7C%7D%5Csum_i%20%5Cfrac%7BZ_j%5E2n_j%7D%7Bn_e%7D%5Cleft%7C%5Cfrac%7B%5Cchi_e%7D%7B%5Cepsilon%7D%5Cright%7C%5E2%20f_%7Bio%7D)
+![](https://latex.codecogs.com/svg.image?S(%5Cvec%7Bk%7D%2C%5Comega)%3D%5Cfrac%7B2%5Cpi%7D%7B%7C%5Cvec%7Bk%7D%7C%7D%5Cleft%7C1-%5Cfrac%7B%5Cchi_e%7D%7B%5Cepsilon%7D%5Cright%7C%5E2f_%7Beo%7D%2B%5Cfrac%7B2%5Cpi%7D%7B%7C%5Cvec%7Bk%7D%7C%7D%5Csum_i%20%5Cfrac%7BZ_j%5E2n_j%7D%7Bn_e%7D%5Cleft%7C%5Cfrac%7B%5Cchi_e%7D%7B%5Cepsilon%7D%5Cright%7C%5E2%20f_%7Bio%7D\fg{white})
 
 ![](https://latex.codecogs.com/svg.image?%5Cvec%7Bk%7D%20%3D%20%5Cvec%7Bk%7D_%7Bout%7D-%5Cvec%7Bk%7D_%7Bin%7D)
 	
