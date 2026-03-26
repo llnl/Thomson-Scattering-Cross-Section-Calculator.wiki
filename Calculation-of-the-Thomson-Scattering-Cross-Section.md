@@ -1,6 +1,6 @@
 The spectral flux Φ<sub>(e,λ)</sub> (W nm<sup>-1</sup>) that should be collected by a detector, due to scattering from a plasma is calculated using a model for the scattered power:
 
-![](https://latex.codecogs.com/svg.image?{\color{red}{%5CPhi_%7Be%2C%5Clambda%7D(%5Clambda_out)%3D%5Cfrac%7B%5Cbar%7BE%7D_en_er_e%5E2cV_s%5COmega_C%7D%7B%5Clambda_%7Bout%7D%5E2%7D\left(%5Cfrac%7B2%5Clambda_%7Bin%7D%7D%20%7B%5Clambda_%7Bout%7D%7D%20-%201\right)S(%5Cvec%7Bk%7D%2C%5Comega))}
+![](https://latex.codecogs.com/svg.image?{\color{red}{%5CPhi_%7Be%2C%5Clambda%7D(%5Clambda_out)%3D%5Cfrac%7B%5Cbar%7BE%7D_en_er_e%5E2cV_s%5COmega_C%7D%7B%5Clambda_%7Bout%7D%5E2%7D\left(%5Cfrac%7B2%5Clambda_%7Bin%7D%7D%20%7B%5Clambda_%7Bout%7D%7D%20-%201\right)S(%5Cvec%7Bk%7D%2C%5Comega))
 
 Where E<sub>e</sub> is the average flux density of the probe beam (power per unit area), λ<sub>in</sub> is the probe wavelength, λ<sub>out</sub> is the scattered wavelength, Ω<sub>C</sub> is the solid angle collected by the diagnostic, V<sub>S</sub>  is the scattering volume and r<sub>e</sub>  is the classical electron radius. S(k,ω) is the dynamic structure factor, describing the spectral density of thermally excited electron density fluctuations of wavevector k and frequency ω.
 
