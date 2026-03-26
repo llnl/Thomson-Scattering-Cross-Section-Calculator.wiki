@@ -1,3 +1,6 @@
+body {
+    background-color: #F0F0F0; /* Use your desired color code */
+  }
 The spectral flux Φ<sub>(e,λ)</sub> (W nm<sup>-1</sup>) that should be collected by a detector, due to scattering from a plasma is calculated using a model for the scattered power:
 
 ![](https://latex.codecogs.com/svg.image?{\color{red}{%5CPhi_%7Be%2C%5Clambda%7D(%5Clambda_out)%3D%5Cfrac%7B%5Cbar%7BE%7D_en_er_e%5E2cV_s%5COmega_C%7D%7B%5Clambda_%7Bout%7D%5E2%7D\left(%5Cfrac%7B2%5Clambda_%7Bin%7D%7D%20%7B%5Clambda_%7Bout%7D%7D%20-%201\right)S(%5Cvec%7Bk%7D%2C%5Comega))
